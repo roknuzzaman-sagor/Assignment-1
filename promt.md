@@ -1,0 +1,1 @@
+give me a section before footer end that i want add to my project like frequently ask question type or anything like you can give me with html code and css
